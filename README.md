@@ -21,4 +21,4 @@ Figma, React, TypeScript, JavaScript, HTML/CSS, Node.js, D3.js, Three.js, GLSL.
 
 **Links**
 
-[toha.sh](https://toha.sh) · [CV (PDF)](https://toha.sh/Anton_Shevchenko_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/tohashevchenko) · [Behance](https://www.behance.net/shevchenko) · [Dribbble](https://dribbble.com/tohashevchenko) · [Email](mailto:ad.shevchenko@gmail.com)
+[toha.sh](https://toha.sh) · [CV (PDF)](https://toha.sh/Anton_Shevchenko_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/tohashevchenko) · [Behance](https://www.behance.net/shevchenko) · [Dribbble](https://dribbble.com/tohashevchenko) · [Email](mailto:hey@toha.sh)
